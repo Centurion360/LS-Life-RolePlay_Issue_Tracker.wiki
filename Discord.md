@@ -1,1 +1,1 @@
-[Discord](https://discord.ls-life.pl)
+Oficjalne zaproszenie na [Discord](https://discord.ls-life.pl) serwera LS-Life
